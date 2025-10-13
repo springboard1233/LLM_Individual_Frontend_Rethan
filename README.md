@@ -234,3 +234,5 @@ For support, email support@fraudshield.com or create an issue in the repository.
 **Built with ❤️ using Lovable - Create beautiful web apps instantly**
 
 *FraudShield - Protecting your business, one transaction at a time.*
+
+Copyright (c) 2025 Vidzai Digital
